@@ -1,0 +1,45 @@
+# 버전 관리
+.git
+.gitignore
+.gitattributes
+
+# 개발 환경
+.env
+.env.local
+.env.*.local
+.vscode
+.idea
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 의존성 (자동 설치됨)
+node_modules
+npm-debug.log
+yarn-error.log
+
+# 빌드 아티팩트
+.next
+out
+build
+dist
+
+# 문서 (배포에 불필요)
+README.md
+CHANGELOG.md
+docs
+
+# 테스트 (프로덕션에 불필요)
+__tests__
+jest.config.js
+coverage
+
+# CI/CD
+.github
+.gitlab-ci.yml
+.circleci
+
+# 기타
+*.md
+LICENSE
