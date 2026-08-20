@@ -2,6 +2,11 @@
 
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
+## 📋 Project Context
+
+- **PRD 문서**: @docs/PRD.md — 프로젝트 요구사항, 기능 정의, 기술 스택
+- **개발 로드맵**: @docs/ROADMAP.md — Phase별 구현 계획, Task별 체크리스트, 진행 상황
+
 ## ⚠️ Critical: This is NOT the Next.js You Know
 
 **Next.js 16** has breaking changes — APIs, conventions, and file structure may differ from your training data. Before writing any code:
